@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent/Brain
+.gemini/
+.agent/
+brain/
+
+# Test/Logs
+*.log
+verify_services.py

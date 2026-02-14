@@ -1,0 +1,8 @@
+streamlit
+newsapi-python
+requests
+beautifulsoup4
+sumy
+nltk
+python-dateutil
+python-dotenv
